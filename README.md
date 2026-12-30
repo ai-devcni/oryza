@@ -1,4 +1,4 @@
-# oryza
+# Oryza
 
 A fast, lightweight web browser for your terminal.
 
