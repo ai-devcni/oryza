@@ -1,6 +1,18 @@
 # Oryza
-
 A fast, lightweight web browser for your terminal.
+
+<img width="2688" height="1512" alt="oryza" src="https://github.com/user-attachments/assets/5e01d345-e6f5-44c6-87e9-f6093239d983" />
+
+
+
+
+
+
+
+
+
+
+
 
 Oryza fetches web pages and presents their readable content in a keyboard-driven interface. It uses reader extraction for articles and a Markdown conversion fallback for indexes and other pages. Links are numbered so you can open them without leaving the keyboard.
 
