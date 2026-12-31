@@ -1,4 +1,4 @@
-# A fast, lightweight web browser for your terminal.
+# A fast, lightweight web browser in your terminal.
 
 
 <p align="center">
